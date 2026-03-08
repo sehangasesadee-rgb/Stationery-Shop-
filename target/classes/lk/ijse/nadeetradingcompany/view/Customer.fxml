@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: linear-gradient(to bottom right, #e3f2fd, #f5f5f5);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nadeetradingcompany.controller.CustomerController">
+   <children>
+
+
+      <HBox alignment="CENTER_LEFT" layoutX="30.0" layoutY="20.0" spacing="15.0">
+         <children>
+
+            <Label style="-fx-font-size: 36;" text="👤" />
+
+
+            <Label text="Customer Management" textFill="#1976d2">
+               <font><Font name="System Bold" size="28.0" /></font>
+            </Label>
+         </children>
+      </HBox>
+
+
+      <VBox layoutX="40.0" layoutY="90.0" prefWidth="330.0" spacing="18.0" style="-fx-background-color: rgba(255, 255, 255, 0.9); -fx-background-radius: 15; -fx-padding: 25; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 0, 3);">
+         <children>
+
+
+            <Label text="Customer Information" textFill="#1976d2">
+               <font><Font name="System Bold" size="16.0" /></font>
+            </Label>
+
+
+            <HBox spacing="12.0">
+               <children>
+                  <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label text="Customer ID" textFill="#666">
+                           <font><Font size="12.0" /></font>
+                        </Label>
+                        <TextField fx:id="idField" onKeyReleased="#handleSearchCustomer" prefHeight="38.0" promptText="Search by ID" style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+                     </children>
+                  </VBox>
+
+                  <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label text="User ID" textFill="#666">
+                           <font><Font size="12.0" /></font>
+                        </Label>
+                        <TextField fx:id="userIdField" prefHeight="38.0" promptText="User ID" style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+
+            <VBox spacing="5.0">
+               <children>
+                  <Label text="Customer Name" textFill="#666">
+                     <font><Font size="12.0" /></font>
+                  </Label>
+                  <TextField fx:id="customerName" prefHeight="38.0" promptText="Enter full name" style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+               </children>
+            </VBox>
+
+            <VBox spacing="5.0">
+               <children>
+                  <Label text="Phone Number" textFill="#666">
+                     <font><Font size="12.0" /></font>
+                  </Label>
+                  <TextField fx:id="customerNumber" prefHeight="38.0" promptText="07XXXXXXXX" style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+               </children>
+            </VBox>
+
+            <VBox spacing="5.0">
+               <children>
+                  <Label text="Email Address" textFill="#666">
+                     <font><Font size="12.0" /></font>
+                  </Label>
+                  <TextField fx:id="customerEmail" prefHeight="38.0" promptText="example@email.com" style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+               </children>
+            </VBox>
+
+            <HBox alignment="CENTER" spacing="12.0" style="-fx-padding: 10 0 0 0;">
+               <children>
+                  <Button onAction="#saveCustomer" prefHeight="42.0" prefWidth="75.0" style="-fx-background-color: linear-gradient(to bottom, #66bb6a, #4caf50); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-font-weight: bold;" text="Save">
+                     <effect><DropShadow color="rgba(76, 175, 80, 0.4)" /></effect>
+                  </Button>
+
+                  <Button onAction="#handleCustomerUpdate" prefHeight="42.0" prefWidth="75.0" style="-fx-background-color: linear-gradient(to bottom, #42a5f5, #2196f3); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-font-weight: bold;" text="Update">
+                     <effect><DropShadow color="rgba(33, 150, 243, 0.4)" /></effect>
+                  </Button>
+
+
+                  <Button onAction="#handleCustomerDelete" prefHeight="42.0" prefWidth="75.0" style="-fx-background-color: linear-gradient(to bottom, #ef5350, #f44336); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-font-weight: bold;" text="Delete">
+                     <effect><DropShadow color="rgba(244, 67, 54, 0.4)" /></effect>
+                  </Button>
+               </children>
+            </HBox>
+
+
+            <Button maxWidth="Infinity" onAction="#handleCustomerReset" prefHeight="38.0" style="-fx-background-color: #9e9e9e; -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand;" text="Reset Form" />
+         </children>
+      </VBox>
+
+
+      <VBox layoutX="395.0" layoutY="90.0" prefHeight="490.0" prefWidth="380.0" spacing="15.0" style="-fx-background-color: rgba(255, 255, 255, 0.9); -fx-background-radius: 15; -fx-padding: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 0, 3);">
+         <children>
+
+
+            <Label text="Customer Records" textFill="#1976d2">
+               <font><Font name="System Bold" size="16.0" /></font>
+            </Label>
+
+
+            <TableView fx:id="tableCustomer" prefHeight="430.0" prefWidth="340.0" style="-fx-background-color: transparent; -fx-background-radius: 10;">
+               <columns>
+
+                  <TableColumn fx:id="colId" prefWidth="70.0" style="-fx-background-color: #e3f2fd;" text="ID" />
+
+
+                  <TableColumn fx:id="colName" prefWidth="130.0" text="Name" />
+
+
+                  <TableColumn fx:id="colNumber" prefWidth="110.0" text="Phone" />
+
+
+                  <TableColumn fx:id="colEmail" prefWidth="90.0" text="Email" />
+               </columns>
+            </TableView>
+         </children>
+      </VBox>
+      <Button fx:id="CustomerReport" layoutX="700.0" layoutY="34.0" mnemonicParsing="false" onAction="#handleCustomerPrint" style="-fx-background-color: white; -fx-border-color: #1976d2; -fx-border-radius: 8;" text="View Report" textFill="#1976d2" />
+   </children>
+</AnchorPane>

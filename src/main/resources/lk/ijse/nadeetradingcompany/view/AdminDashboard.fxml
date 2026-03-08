@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.effect.DropShadow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="650.0" prefWidth="1000.0" style="-fx-background-color: linear-gradient(to bottom right, #d6ebf7, #e8f4f8);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nadeetradingcompany.controller.AdminDashboardController">
+   <children>
+
+      <VBox prefHeight="650.0" prefWidth="320.0" spacing="8.0" style="-fx-background-color: linear-gradient(to bottom, #2196F3, #1976D2); -fx-padding: 30 20 20 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 5, 0);">
+         <children>
+
+            <HBox alignment="CENTER_LEFT" spacing="15.0" style="-fx-padding: 0 0 25 0;">
+               <children>
+                  <VBox alignment="CENTER" prefHeight="56.0" prefWidth="56.0" style="-fx-background-color: white; -fx-background-radius: 28; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 5, 0, 0, 2);">
+                     <children>
+                        <ImageView fitHeight="31.0" fitWidth="35.0" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@image/Nadee%20Trading%20Company%20(Pvt)%20Ltd.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </VBox>
+                  <VBox spacing="2.0">
+                     <children>
+                        <Label text="NADEE TRADING" textFill="WHITE">
+                           <font><Font name="System Bold" size="18.0" /></font>
+                        </Label>
+                        <Label text="Admin Dashboard" textFill="rgba(255,255,255,0.8)">
+                           <font><Font size="11.0" /></font>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+
+            <Separator prefWidth="280.0" style="-fx-background-color: rgba(255,255,255,0.25);" />
+            <Label style="-fx-padding: 15 0 8 5;" text="MANAGEMENT" textFill="rgba(255,255,255,0.7)">
+               <font><Font name="System Bold" size="11.0" /></font>
+            </Label>
+
+            <Button maxWidth="Infinity" onAction="#navigateToCustomer" prefHeight="48.0" style="-fx-background-color: rgba(255,255,255,0.15); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="👤  Customer Management">
+               <effect><DropShadow color="rgba(0,0,0,0.25)" offsetY="2" radius="5" /></effect>
+            </Button>
+
+            <Button maxWidth="Infinity" onAction="#navigateToItem" prefHeight="48.0" style="-fx-background-color: rgba(255,255,255,0.15); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="📦  Item Management">
+               <effect><DropShadow color="rgba(0,0,0,0.25)" offsetY="2" radius="5" /></effect>
+            </Button>
+
+            <Button maxWidth="Infinity" onAction="#navigateToSupplier" prefHeight="48.0" style="-fx-background-color: rgba(255,255,255,0.15); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="👥  Supplier Management">
+               <effect><DropShadow color="rgba(0,0,0,0.25)" offsetY="2" radius="5" /></effect>
+            </Button>
+
+            <Separator prefWidth="280.0" style="-fx-background-color: rgba(255,255,255,0.15);" />
+            <Label style="-fx-padding: 8 0 8 5;" text="OPERATIONS" textFill="rgba(255,255,255,0.7)">
+               <font><Font name="System Bold" size="11.0" /></font>
+            </Label>
+
+            <Button maxWidth="Infinity" onAction="#navigateToOrders" prefHeight="48.0" style="-fx-background-color: rgba(255,255,255,0.15); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="🧾  Order Management">
+               <effect><DropShadow color="rgba(0,0,0,0.25)" offsetY="2" radius="5" /></effect>
+            </Button>
+
+            <Button maxWidth="Infinity" onAction="#navigateToPayment" prefHeight="48.0" style="-fx-background-color: rgba(255,255,255,0.15); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="💳  Payment Details">
+               <effect><DropShadow color="rgba(0,0,0,0.25)" offsetY="2" radius="5" /></effect>
+            </Button>
+
+            <Button maxWidth="Infinity" onAction="#navigateToDelivery" prefHeight="48.0" style="-fx-background-color: rgba(255,255,255,0.15); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="🚚  Delivery Status">
+               <effect><DropShadow color="rgba(0,0,0,0.25)" offsetY="2" radius="5" /></effect>
+            </Button>
+
+            <Separator prefWidth="280.0" style="-fx-background-color: rgba(255,255,255,0.15);" />
+
+            <Button maxWidth="Infinity" onAction="#navigateToUser" prefHeight="48.0" style="-fx-background-color: #43A047; -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-font-weight: bold; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="👥  User Accounts">
+               <effect><DropShadow color="rgba(0,0,0,0.35)" offsetY="3" radius="6" /></effect>
+            </Button>
+
+            <Region VBox.vgrow="ALWAYS" />
+
+            <Button maxWidth="Infinity" onAction="#logout" prefHeight="48.0" style="-fx-background-color: #E53935; -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-font-weight: bold; -fx-alignment: CENTER-LEFT; -fx-padding: 0 0 0 20;" text="🔌  Logout / Exit">
+               <effect><DropShadow color="rgba(0,0,0,0.35)" offsetY="3" radius="6" /></effect>
+            </Button>
+
+            <Separator prefWidth="280.0" style="-fx-background-color: rgba(255,255,255,0.15); -fx-padding: 5 0 0 0;" />
+
+            <Button mnemonicParsing="false" onAction="#navigateToHome" prefHeight="60.0" prefWidth="280.0" style="-fx-background-color: rgba(0,0,0,0.1); -fx-cursor: hand;" text="Admin                                                 &gt;" textFill="WHITE">
+               <graphic>
+                  <ImageView fitHeight="30.0" fitWidth="88.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@image/wh_-removebg-preview.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+         </children>
+      </VBox>
+
+      <AnchorPane fx:id="contentPane" layoutX="320.0" prefHeight="650.0" prefWidth="680.0" style="-fx-background-color: transparent;" />
+   </children>
+</AnchorPane>

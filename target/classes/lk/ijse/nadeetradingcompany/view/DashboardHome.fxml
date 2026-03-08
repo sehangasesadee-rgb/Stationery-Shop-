@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="650.0" prefWidth="680.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <VBox alignment="CENTER" layoutX="217.0" layoutY="161.0" prefHeight="328.0" prefWidth="570.0" spacing="20.0" style="-fx-background-color: rgba(255, 255, 255, 0.95); -fx-background-radius: 20; -fx-padding: 50 40 50 40; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 25, 0, 0, 8);">
+            <children>
+                <ImageView fitHeight="88.0" fitWidth="85.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@image/Nadee%20Trading%20Company%20(Pvt)%20Ltd.png" />
+                    </image>
+                </ImageView>
+                <Label text="Welcome to" textFill="#888"><font><Font size="16.0" /></font></Label>
+                <Label text="Nadee Trading Dashboard" textFill="#1976D2"><font><Font name="System Bold" size="26.0" /></font></Label>
+                <Label text="Select an option from the menu to get started" textAlignment="CENTER" textFill="#999" wrapText="true"><font><Font size="13.0" /></font></Label>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

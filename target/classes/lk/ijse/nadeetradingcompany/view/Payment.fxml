@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.effect.DropShadow?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" style="-fx-background-color: linear-gradient(to bottom right, #e3f2fd, #f5f5f5);" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nadeetradingcompany.controller.PaymentController">
+    <children>
+
+        <HBox alignment="CENTER_LEFT" layoutX="30.0" layoutY="20.0" spacing="15.0">
+            <children>
+                <Label text="💳" style="-fx-font-size: 36;" />
+
+                <Label text="Payment Management" textFill="#1976d2">
+                    <font><Font name="System Bold" size="28.0" /></font>
+                </Label>
+            </children>
+        </HBox>
+
+        <VBox layoutX="40.0" layoutY="90.0" spacing="20.0" prefWidth="320.0"
+              style="-fx-background-color: rgba(255, 255, 255, 0.9); -fx-background-radius: 15; -fx-padding: 25; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 0, 3);">
+            <children>
+
+
+                <Label text="Process Payment" textFill="#1976d2">
+                    <font><Font name="System Bold" size="16.0" /></font>
+                </Label>
+
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Payment ID" textFill="#666">
+                            <font><Font size="12.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtPaymentId" prefHeight="38.0" promptText="e.g., P001"
+                                   style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Order ID" textFill="#666">
+                            <font><Font size="12.0" /></font>
+                        </Label>
+                        <ComboBox fx:id="cmbOrderId" prefHeight="38.0" prefWidth="270.0" promptText="Select Order"
+                                  style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Amount (Rs.)" textFill="#666">
+                            <font><Font size="12.0" /></font>
+                        </Label>
+                        <TextField fx:id="txtAmount" prefHeight="38.0" promptText="Enter amount"
+                                   style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Payment Method" textFill="#666">
+                            <font><Font size="12.0" /></font>
+                        </Label>
+                        <ComboBox fx:id="cmbMethod" prefHeight="38.0" prefWidth="270.0" promptText="Select Method"
+                                  style="-fx-background-color: white; -fx-border-color: #42a5f5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-border-width: 1.5;" />
+                    </children>
+                </VBox>
+
+                <VBox spacing="5.0">
+                    <children>
+                        <Label text="Payment Date" textFill="#666">
+                            <font><Font size="12.0" /></font>
+                        </Label>
+                        <Label fx:id="lblDate" text="Date: 2026-01-04" textFill="#1976d2">
+                            <font><Font name="System Bold" size="14.0" /></font>
+                        </Label>
+                    </children>
+                </VBox>
+
+                <Button onAction="#btnSaveOnAction" prefHeight="45.0" maxWidth="Infinity"
+                        style="-fx-background-color: linear-gradient(to bottom, #66bb6a, #4caf50); -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand; -fx-font-weight: bold; -fx-font-size: 15;"
+                        text="✓ Process Payment">
+                    <effect><DropShadow color="rgba(76, 175, 80, 0.4)" /></effect>
+                </Button>
+
+                <Button onAction="#btnResetOnAction" prefHeight="35.0" maxWidth="Infinity"
+                        style="-fx-background-color: #9e9e9e; -fx-text-fill: white; -fx-background-radius: 10; -fx-cursor: hand;"
+                        text="Reset Form" />
+            </children>
+        </VBox>
+
+        <VBox layoutX="385.0" layoutY="90.0" spacing="15.0" prefWidth="390.0" prefHeight="490.0"
+              style="-fx-background-color: rgba(255, 255, 255, 0.9); -fx-background-radius: 15; -fx-padding: 20; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 15, 0, 0, 3);">
+            <children>
+
+                <Label text="Payment Records" textFill="#1976d2">
+                    <font><Font name="System Bold" size="16.0" /></font>
+                </Label>
+
+                <TableView fx:id="tblPayment" prefHeight="430.0" prefWidth="350.0">
+                    <columns>
+
+                        <TableColumn fx:id="colPayId" prefWidth="70" text="Pay ID" style="-fx-background-color: #e3f2fd;" />
+
+                        <TableColumn fx:id="colOrderId" prefWidth="80" text="Order ID" />
+
+                        <TableColumn fx:id="colAmount" prefWidth="95" text="Amount" />
+
+                        <TableColumn fx:id="colDate" prefWidth="95" text="Date" />
+
+                        <TableColumn fx:id="colMethod" prefWidth="80" text="Method" />
+                    </columns>
+                </TableView>
+            </children>
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,113 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="ssd" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="cc8ca240-bb00-42cc-b6fd-478f1c0002f3">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="MYSQL"/>
+	<query language="SQL"><![CDATA[SELECT * FROM customer]]></query>
+	<field name="cus_id" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="cus_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="cus_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="user_id" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="user_id"/>
+		<property name="com.jaspersoft.studio.field.label" value="user_id"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="name" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="name"/>
+		<property name="com.jaspersoft.studio.field.label" value="name"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="phone" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="phone"/>
+		<property name="com.jaspersoft.studio.field.label" value="phone"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<field name="email" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="email"/>
+		<property name="com.jaspersoft.studio.field.label" value="email"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="customer"/>
+	</field>
+	<background splitType="Stretch"/>
+	<title splitType="Stretch"/>
+	<pageHeader height="42" splitType="Stretch">
+		<element kind="staticText" uuid="48d4b72b-0911-4f01-8504-ee5bbb009209" x="190" y="10" width="200" height="30" forecolor="#1527EB" backcolor="#FFFFFF" fontName="Berlin Sans FB" fontSize="15.0">
+			<text><![CDATA[Nadee Trading Company]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+	</pageHeader>
+	<columnHeader height="39" splitType="Stretch">
+		<element kind="staticText" uuid="9ca80b9d-a62f-4138-b615-49077ed497f0" x="2" y="9" width="79" height="30">
+			<text><![CDATA[ID]]></text>
+			<box leftPadding="35">
+				<bottomPen lineWidth="2.0"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="eb544d55-7eb9-4767-bf91-1f24280e8826" x="81" y="9" width="90" height="30">
+			<text><![CDATA[User ID]]></text>
+			<box leftPadding="30">
+				<bottomPen lineWidth="2.0"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="7388ebf4-0dc3-46c6-91ed-69658097996e" x="172" y="9" width="100" height="30">
+			<text><![CDATA[Name]]></text>
+			<box leftPadding="35">
+				<bottomPen lineWidth="2.0"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="fadc1545-a9bc-4288-82c9-1365e1ef217e" x="272" y="9" width="102" height="30">
+			<text><![CDATA[Phone]]></text>
+			<box leftPadding="35">
+				<bottomPen lineWidth="2.0"/>
+			</box>
+		</element>
+		<element kind="staticText" uuid="5c066e09-7c4d-49cb-a12a-16fa3e6e8933" x="374" y="9" width="171" height="30">
+			<text><![CDATA[Email]]></text>
+			<box leftPadding="35">
+				<bottomPen lineWidth="2.0"/>
+			</box>
+		</element>
+	</columnHeader>
+	<detail>
+		<band height="34" splitType="Stretch">
+			<element kind="textField" uuid="4f56bf8f-a431-4f68-be62-d77662a5029a" x="2" y="3" width="79" height="30">
+				<expression><![CDATA[$F{cus_id}]]></expression>
+				<box leftPadding="20">
+					<leftPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="8ae60e0c-6742-4771-b30e-ad4bfa31f4c1" x="81" y="3" width="91" height="30">
+				<expression><![CDATA[$F{user_id}]]></expression>
+				<box leftPadding="20">
+					<leftPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="ab13d55e-7b0c-433d-844d-1a633757cbf6" x="172" y="3" width="97" height="30">
+				<expression><![CDATA[$F{name}]]></expression>
+				<box leftPadding="20">
+					<leftPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="962078e2-e7d8-4e46-98ad-c94190c87f22" x="269" y="3" width="104" height="30">
+				<expression><![CDATA[$F{phone}]]></expression>
+				<box leftPadding="30">
+					<leftPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+			<element kind="textField" uuid="bcdb2e58-255a-472a-9f86-041762f6dc05" x="373" y="3" width="172" height="30">
+				<expression><![CDATA[$F{email}]]></expression>
+				<box leftPadding="35">
+					<leftPen lineWidth="1.0"/>
+					<rightPen lineWidth="1.0"/>
+				</box>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>
